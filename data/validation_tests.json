@@ -1,0 +1,17 @@
+[
+  {
+    "row": 0,
+    "id": "-1",
+    "errors": "[{\"schema_context\":\"Column\",\"column\":\"id\",\"check\":\"greater_than(0)\",\"check_number\":0,\"failure_case\":-1,\"index\":0}]"
+  },
+  {
+    "row": 1,
+    "id": "1",
+    "errors": "[{\"schema_context\":\"Column\",\"column\":\"rating\",\"check\":\"in_range(0, 10)\",\"check_number\":0,\"failure_case\":12.0,\"index\":1}]"
+  },
+  {
+    "row": 2,
+    "id": "1",
+    "errors": "[{\"schema_context\":\"Column\",\"column\":\"premiered\",\"check\":\"<lambda>\",\"check_number\":0,\"failure_case\":\"2020-99-99\",\"index\":2}]"
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "topic": "tvmaze-c8bc81e5104d49969e5c5fa32b17dc9e",
+  "collected": 946,
+  "published": 946,
+  "consumed": 946,
+  "valid": 946,
+  "invalid": 0,
+  "invalid_tests_detected": 3,
+  "cleaned": 946,
+  "storage": {
+    "first_load": 946,
+    "second_load": 946,
+    "identical": true
+  },
+  "quality": {
+    "missing_before": {
+      "id": 0,
+      "name": 0,
+      "language": 0,
+      "genres": 0,
+      "rating": 299,
+      "runtime": 4,
+      "premiered": 0,
+      "status": 0
+    },
+    "duplicates_removed": 0,
+    "missing_after": {
+      "id": 0,
+      "name": 0,
+      "language": 0,
+      "genres": 0,
+      "rating": 299,
+      "runtime": 4,
+      "premiered": 0,
+      "status": 0,
+      "year": 0,
+      "rating_percent": 299
+    }
+  },
+  "eda": {
+    "rated": 647,
+    "mean_rating": 7.227357032457497,
+    "median_rating": 7.3,
+    "filtered": 71,
+    "most_common_rated_genre": "Drama",
+    "genre_mean": 7.364968152866242,
+    "year_groups": 55
+  }
+}

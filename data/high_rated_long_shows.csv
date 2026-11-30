@@ -1,0 +1,72 @@
+id,name,language,genres,rating,runtime,premiered,status,year,rating_percent
+1031,El Internado,Spanish,"[""Drama"", ""Mystery"", ""Thriller""]",8.0,80.0,2007-05-24,Ended,2007,80.0
+1035,Life,English,"[""Crime"", ""Drama""]",8.0,60.0,2007-09-26,Ended,2007,80.0
+1051,The 10th Kingdom,English,"[""Adventure"", ""Drama"", ""Fantasy""]",8.0,120.0,2000-02-27,Ended,2000,80.0
+1061,Terriers,English,"[""Comedy"", ""Crime"", ""Drama""]",8.0,60.0,2010-09-08,Ended,2010,80.0
+1063,Studio 60 on the Sunset Strip,English,"[""Comedy"", ""Drama""]",8.0,60.0,2006-09-18,Ended,2006,80.0
+1065,Spaced,English,"[""Comedy""]",8.0,30.0,1999-09-24,Ended,1999,80.0
+1072,Blackadder,English,"[""Comedy"", ""History""]",8.4,30.0,1983-06-15,Ended,1983,84.0
+1075,Brideshead Revisited,English,"[""Drama""]",8.1,60.0,1981-10-12,Ended,1981,81.0
+1085,Coupling,English,"[""Comedy"", ""Romance""]",8.1,30.0,2000-05-12,Ended,2000,81.0
+1104,"I, Claudius",English,"[""Drama"", ""History""]",8.0,50.0,1976-09-20,Ended,1976,80.0
+1110,Kings,English,"[""Drama"", ""Science-Fiction""]",8.0,60.0,2009-03-15,Ended,2009,80.0
+1121,Cowboy Bebop,Japanese,"[""Action"", ""Adventure"", ""Anime"", ""Science-Fiction""]",8.3,30.0,1998-10-24,Ended,1998,83.0
+1128,Cosmos,English,"[""History"", ""Mystery"", ""Nature""]",8.5,60.0,1980-09-28,Ended,1980,85.0
+1151,The Young Ones,English,"[""Comedy""]",8.0,35.0,1982-11-09,Ended,1982,80.0
+1156,North & South,English,"[""Drama"", ""Romance""]",8.0,60.0,2004-11-14,Ended,2004,80.0
+1157,North and South,English,"[""Drama"", ""History"", ""War""]",8.2,91.0,1985-11-03,Ended,1985,82.0
+1166,Agatha Christie Poirot,English,"[""Crime"", ""Drama"", ""Mystery""]",8.2,89.0,1989-01-08,Ended,1989,82.0
+1177,Good Witch,English,"[""Family"", ""Mystery"", ""Romance""]",8.0,62.0,2008-01-18,Ended,2008,80.0
+1216,Bosch,English,"[""Crime"", ""Drama"", ""Mystery""]",8.5,52.0,2015-02-13,Ended,2015,85.0
+1224,"Unsere Mütter, unsere Väter",German,"[""Action"", ""Drama"", ""War""]",8.0,90.0,2013-03-17,Ended,2013,80.0
+1228,Penoza,Dutch,"[""Crime"", ""Drama""]",8.0,50.0,2010-09-12,Ended,2010,80.0
+1243,Houdini,English,"[""Drama""]",8.1,120.0,2014-09-01,Ended,2014,81.0
+1267,Emma,English,"[""Comedy"", ""Drama"", ""Romance""]",8.0,60.0,2009-10-04,Ended,2009,80.0
+1268,Endeavour,English,"[""Crime"", ""Drama"", ""Mystery""]",8.5,120.0,2012-01-02,Ended,2012,85.0
+1272,Foyle's War,English,"[""Crime"", ""Drama""]",8.0,120.0,2002-10-27,Ended,2002,80.0
+1275,John Adams,English,"[""Drama"", ""History""]",8.0,70.0,2008-03-16,Ended,2008,80.0
+1283,Slings & Arrows,English,"[""Comedy"", ""Drama"", ""Romance""]",8.0,60.0,2003-11-03,Ended,2003,80.0
+1285,Summer Heights High,English,"[""Comedy"", ""Drama"", ""Family""]",8.0,30.0,2007-09-05,Ended,2007,80.0
+1297,Every Witch Way,English,"[""Children"", ""Comedy"", ""Fantasy""]",8.0,30.0,2014-01-01,Ended,2014,80.0
+1363,Humans,English,"[""Drama"", ""Science-Fiction"", ""Thriller""]",8.2,60.0,2015-06-14,Ended,2015,82.0
+1367,Sense8,English,"[""Drama"", ""Science-Fiction"", ""Thriller""]",8.1,59.0,2015-06-05,Ended,2015,81.0
+1369,Marvel's Daredevil,English,"[""Action"", ""Crime"", ""Drama""]",8.4,55.0,2015-04-10,Ended,2015,84.0
+1371,Westworld,English,"[""Drama"", ""Science-Fiction"", ""Western""]",8.2,63.0,2016-10-02,Ended,2016,82.0
+1410,The Booth at the End,English,"[""Drama"", ""Mystery""]",8.0,30.0,2010-08-27,Ended,2010,80.0
+1422,Arctic Air,English,"[""Action"", ""Adventure"", ""Drama""]",8.1,60.0,2012-01-10,Ended,2012,81.0
+1425,Our Zoo,English,"[""Drama"", ""Thriller""]",8.0,60.0,2014-09-03,Ended,2014,80.0
+1443,Review,English,"[""Comedy""]",8.0,30.0,2014-03-06,Ended,2014,80.0
+1449,Life Below Zero°,English,"[""Nature""]",8.0,60.0,2013-05-19,Running,2013,80.0
+1462,Combat!,English,"[""Action"", ""Drama"", ""War""]",8.0,60.0,1962-10-02,Ended,1962,80.0
+1476,In Search of.....,English,"[""History"", ""Mystery"", ""Supernatural""]",8.0,30.0,1977-04-17,Ended,1977,80.0
+1507,Voyagers!,English,"[""Adventure"", ""Family"", ""Science-Fiction""]",8.0,60.0,1982-10-03,Ended,1982,80.0
+1530,The Vicar of Dibley,English,"[""Comedy""]",8.0,34.0,1994-11-10,Ended,1994,80.0
+1559,See No Evil,English,"[""Crime"", ""Drama"", ""Mystery""]",8.1,60.0,2015-02-17,Running,2015,81.0
+1581,Gangland Undercover,English,"[""Crime"", ""Drama""]",8.0,60.0,2015-02-24,Ended,2015,80.0
+1603,Samurai Jack,English,"[""Action"", ""Adventure""]",8.0,30.0,2001-08-10,Ended,2001,80.0
+1606,Yes Minister,English,"[""Comedy""]",8.0,30.0,1980-02-25,Ended,1980,80.0
+1611,Spider-Man,English,"[""Action"", ""Adventure"", ""Science-Fiction""]",8.1,30.0,1994-11-19,Ended,1994,81.0
+1632,C.S. Forester's Horatio Hornblower,English,"[""Action"", ""Adventure"", ""Drama""]",8.0,120.0,1998-10-07,Ended,1998,80.0
+1654,Human Planet,English,"[""Nature""]",8.0,60.0,2011-01-13,Ended,2011,80.0
+1678,Poldark,English,"[""Drama"", ""Romance""]",8.3,60.0,2015-03-08,Ended,2015,83.0
+1719,Mr. Bean,English,"[""Comedy"", ""Family""]",8.1,30.0,1990-01-01,Ended,1990,81.0
+1720,The League of Gentlemen,English,"[""Comedy""]",8.0,30.0,1999-01-11,Ended,1999,80.0
+1776,Porridge,English,"[""Comedy"", ""Crime""]",8.0,30.0,1974-09-05,Ended,1974,80.0
+1788,Killjoys,English,"[""Action"", ""Adventure"", ""Science-Fiction""]",8.0,60.0,2015-06-19,Ended,2015,80.0
+1789,Friday Night Dinner,English,"[""Comedy"", ""Family""]",8.0,32.0,2011-02-25,Ended,2011,80.0
+1804,The Man in the High Castle,English,"[""Drama"", ""Science-Fiction"", ""Thriller""]",8.1,58.0,2015-01-15,Ended,2015,81.0
+1808,Underbelly,English,"[""Crime"", ""Drama""]",8.0,60.0,2008-02-13,Ended,2008,80.0
+1814,The Doctor Blake Mysteries,English,"[""Crime"", ""Drama"", ""Mystery""]",8.1,60.0,2013-02-01,Ended,2013,81.0
+1819,Dark Matter,English,"[""Action"", ""Adventure"", ""Science-Fiction""]",8.2,60.0,2015-06-12,Ended,2015,82.0
+1825,The Expanse,English,"[""Mystery"", ""Science-Fiction"", ""Thriller""]",8.7,55.0,2015-12-14,Ended,2015,87.0
+1828,Wentworth,English,"[""Crime"", ""Drama""]",8.0,60.0,2013-05-01,Ended,2013,80.0
+1833,Banished,English,"[""Drama"", ""History""]",8.0,60.0,2015-03-05,Ended,2015,80.0
+1859,Lucifer,English,"[""Crime"", ""Drama"", ""Supernatural""]",8.3,58.0,2016-01-25,Ended,2016,83.0
+1871,Mr. Robot,English,"[""Crime"", ""Drama"", ""Thriller""]",8.3,61.0,2015-06-24,Ended,2015,83.0
+1887,This is England,English,"[""Crime"", ""Drama""]",8.0,51.0,2010-09-07,Ended,2010,80.0
+1889,Taken,English,"[""Science-Fiction""]",8.1,90.0,2002-12-02,Ended,2002,81.0
+1910,Bron / Broen,Swedish,"[""Crime"", ""Drama"", ""Thriller""]",8.3,60.0,2011-09-28,Ended,2011,83.0
+1929,The Avengers,English,"[""Action"", ""Comedy"", ""Crime""]",8.1,60.0,1961-01-07,Ended,1961,81.0
+1935,Ghost in the Shell: Stand Alone Complex,Japanese,"[""Action"", ""Anime"", ""Science-Fiction"", ""Thriller""]",8.0,30.0,2002-10-01,Ended,2002,80.0
+1964,Kiseijuu: Sei no Kakuritsu,Japanese,"[""Action"", ""Anime"", ""Horror""]",8.0,30.0,2014-10-09,Ended,2014,80.0
+1981,Due South,English,"[""Action"", ""Crime"", ""Drama""]",8.0,60.0,1994-04-26,Ended,1994,80.0

@@ -1,0 +1,11 @@
+,0
+id,int64
+name,object
+language,object
+genres,object
+rating,float64
+runtime,float64
+premiered,datetime64[ns]
+status,object
+year,Int64
+rating_percent,float64
